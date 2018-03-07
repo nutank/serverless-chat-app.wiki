@@ -1,8 +1,8 @@
 # Pre-requisites
 
-# Windows
+## Windows
 
-## 1)Install NVM
+### 1)Install NVM
 
 Download NVM for windows from the following link: [https://github.com/coreybutler/nvm-windows/releases/download/1.1.6/nvm-setup.zip](https://github.com/coreybutler/nvm-windows/releases/download/1.1.6/nvm-setup.zip)
 
@@ -26,7 +26,7 @@ Deleting the existing values of path can stop many programs from working. PLease
 
 Start a new command prompt and type in &quot;_nvm_&quot; to check if it is working
 
-##2) Install NPM and Node.js
+###2) Install NPM and Node.js
 
 Close the cmd prompt, right click on the start and open &quot;_Command Prompt (Admin)_&quot;
 
@@ -36,17 +36,17 @@ Verify the installation by typing &quot;_npm_&quot; on the prompt
 
 Note: if you have a 64bit machine, u will have to go to the directory where node is installed and rename it from &quot;_node64_&quot; to &quot;_node_&quot;
 
-##3) Install firebase tools
+###3) Install firebase tools
 
 In your terminal type &quot;_npm -g install firebase-tools_&quot;
 
 Type &quot;_firebase --version_&quot; to verify install
 
-##4) Install Git:
+###4) Install Git:
 
 Go to : [https://git-scm.com/download/win](https://git-scm.com/download/win) and download the latest version and install it
 
-# Linux:
+## Linux:
 
 ##1. 1)Install NVM
 
@@ -54,14 +54,14 @@ Open terminal and type
 
 &quot;_wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh_ _|_ _bash_&quot;
 
-##2) Install NPM and Node.js
+###2) Install NPM and Node.js
 
 Type &quot;_nvm install node_&quot; on your terminal
 
-##3) Install firebase tools
+###3) Install firebase tools
 
 Once node.js and npm is installed, type &quot;_npm -g install firebase-tools_&quot;
 
-##4) Install Git
+###4) Install Git
 
 To install git, type &quot;_sudo apt-get install git_&quot;
