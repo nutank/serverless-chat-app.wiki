@@ -34,3 +34,20 @@ FriendlyChat.prototype.signIn = function() {
  
 // Sign out of Firebase.
   this.auth.signOut();`
+
+
+`On Successful Login
+
+FriendlyChat.prototype.onAuthStateChanged = function(user) {
+  		if (user) { // User is signed in!		
+// Get profile pic and user's name from the Firebase user object.
+    	var profilePicUrl = user.photoURL;
+    	var userName = user.displayName;
+
+Detect if user actually logged in
+// Returns true if user is signed-in. Otherwise false and displays a message.
+	FriendlyChat.prototype.checkSignedInWithMessage = function() {
+  		// Return true if the user is signed in Firebase
+  		if (this.auth.currentUser) {
+    		return true;
+ 	 }	`
