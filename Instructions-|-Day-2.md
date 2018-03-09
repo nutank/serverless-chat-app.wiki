@@ -1,1 +1,10 @@
-## Day 2
+```c
+//To get latest firebase tools
+sudo npm i -g firebase-tools 
+
+//After navigating to functions folder
+npm install
+sudo npm i --save firebase-functions@latest
+
+```
+
