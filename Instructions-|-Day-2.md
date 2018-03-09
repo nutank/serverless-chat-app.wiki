@@ -12,3 +12,8 @@ sudo npm i --save firebase-functions@latest
 
 ```
 
+```c
+Refer to emojis here
+https://www.piliapp.com/facebook-symbols/
+```
+
