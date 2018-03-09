@@ -1,4 +1,8 @@
 ```c
+git clone https://github.com/nutank/serverless-chat-app.git
+```
+
+```c
 //To get latest firebase tools
 sudo npm i -g firebase-tools 
 
