@@ -1,1 +1,2 @@
-TBD
+First we have to initialise firebase:
+
