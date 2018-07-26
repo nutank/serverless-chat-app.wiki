@@ -26,3 +26,12 @@ FriendlyChat.prototype.signIn = function() {
   this.auth.signInWithPopup(provider);
 };
 ```
+Add the code to signout
+
+```c
+// Signs-out of Friendly Chat.
+FriendlyChat.prototype.signOut = function() {
+  // Sign out of Firebase.
+  this.auth.signOut();
+};
+```
