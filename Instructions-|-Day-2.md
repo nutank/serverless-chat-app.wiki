@@ -40,5 +40,9 @@ FriendlyChat.prototype.saveMessage = function(e) {
 };
 ```
 Once you are done, come out of web folder in your cmd, and do the following
+```c
 git reset --hard
+```
+```c
 git pull origin master
+```
