@@ -90,3 +90,9 @@ function emojifyText(text) {
     return emojifiedText;
 }
 ```
+
+
+Save changes in index.js and run the following command
+```c
+firebase deploy --only functions
+```
