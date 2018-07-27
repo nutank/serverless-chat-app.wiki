@@ -46,3 +46,40 @@ git reset --hard
 ```c
 git pull origin master
 ```
+
+
+```c
+const functions = require('firebase-functions');
+
+// replaces keywords with emoji in the "text" key of messages
+// pushed to /messages
+exports.emojify = functions.database.ref('/messages/{pushId}/text')
+	.onCreate((snapshot, context) => {
+
+        // Now we begin the emoji transformation
+        console.log("emojifying!");
+
+        // Get the value from the 'text' key of the message
+        const originalText = snapshot.val();
+
+        console.log(originalText);
+        const emojifiedText = emojifyText(originalText);
+
+        // Return a JavaScript Promise to update the database node
+        return snapshot.ref.parent.child('text').set(emojifiedText);
+    });
+
+```
+
+```c
+// Returns text with keywords replaced by emoji
+// Replacing with the regular expression /.../ig does a case-insensitive
+// search (i flag) for all occurrences (g flag) in the string
+function emojifyText(text) {
+    var emojifiedText = text;
+    emojifiedText = emojifiedText.replace(/\blol\b/ig, "😂");
+    emojifiedText = emojifiedText.replace(/\bcat\b/ig, "😸");
+    emojifiedText = emojifiedText.replace(/\bgrin\b/ig, "😬");
+    return emojifiedText;
+}
+```
