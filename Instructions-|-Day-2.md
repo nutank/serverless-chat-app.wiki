@@ -47,7 +47,7 @@ git reset --hard
 git pull origin master
 ```
 
-
+Cloud function for emojification of chat text. Place it in functions/index.js
 ```c
 const functions = require('firebase-functions');
 
