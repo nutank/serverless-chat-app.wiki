@@ -47,6 +47,12 @@ git reset --hard
 git pull origin master
 ```
 
+```c
+Refer to emojis here
+https://www.piliapp.com/facebook-symbols/
+```
+
+
 Cloud function for emojification of chat text. Place it in functions/index.js
 ```c
 const functions = require('firebase-functions');
@@ -70,6 +76,7 @@ exports.emojify = functions.database.ref('/messages/{pushId}/text')
     });
 
 ```
+
 
 ```c
 // Returns text with keywords replaced by emoji
